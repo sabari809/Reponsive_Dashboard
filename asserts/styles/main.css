@@ -1,0 +1,513 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  padding: 0.2rem;
+  font-family: "inter",sans-serif;
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--bgcTop);
+  color: var(--text);
+}
+
+:root {
+  --bgcTop: rgb(10, 10, 34);
+  --border : rgb(199, 185, 185);
+  --content : rgb(11, 11, 41);
+  --text: rgb(255, 255, 255);
+  --para: rgb(197, 181, 181);
+}
+
+main {
+  display: flex;
+  gap: 2rem;
+  width: 100%;
+  
+}
+
+aside {
+  font-size: large;
+  border-radius: 12px;
+  color: var(--text);
+  padding: 20px;
+  width: 260px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+aside nav {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+aside nav .logo p {
+  font-weight: 700;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+aside nav ul {
+  list-style: none;
+}
+
+aside nav ul li {
+  padding: 10px 0;
+  cursor: pointer;
+
+}
+
+.helpCard{
+  border: 1px solid rgb(199, 185, 185);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 10px;
+}
+
+.questMark{
+  width: 20px;
+  text-align: center;
+  border-radius: 60%;
+  padding: 2px;
+}
+
+.help{
+  background-color: #fff;
+  width: 25px;
+  padding: 1px;
+  display: flex;
+  border-radius: 12px;
+  justify-content: center;
+  align-items: center;
+}
+
+.helpDesc{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.helpDesc button{
+    border-radius: 12px;
+    height: 20px;
+}
+
+.navDash ul,
+.acpg,
+.acpg ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.dashNav {
+  font-size: medium;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.navlist {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.inp {
+  border-radius: 12px;
+  padding: 5px;
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 1rem;
+  font-size: medium;
+  border: 1px solid rgb(216, 205, 205);
+  padding: 10px;
+  border-radius: 12px;
+}
+
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+  margin-top:  1rem;
+}
+
+.card {
+  background-color: var(--content);
+  border: 1px solid var(--border);
+  width: 100%;
+  border-radius: 12px;
+  padding: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px;
+}
+
+.card i{
+  font-size: 28px;
+  color: #3b82f6;
+}
+
+.money {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.money span {
+  color: rgb(0, 167, 0);
+  font-size: small;
+}
+
+.sipCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+  gap: 10px;
+}
+
+.sipCard {
+  background-color: var(--content);
+  border: 1px solid black;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: space-between;
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.sipCard button {
+  border: none;
+  background-color: none;
+  border-radius: 12px;
+  background-color: inherit;
+  color: var(--text);
+  width: 100px;
+  height: 20px;
+}
+
+.satis {
+  background-color: var(--content);
+  border: 1px solid black;
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.referal {
+  background-color: var(--content);
+  border: 1px solid black;
+  border-radius: 12px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.referal p {
+  font-size: medium;
+}
+
+.referalCards {
+  font-size: small;
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
+  justify-content: center;
+  text-align: center;
+}
+
+.stat-number{
+  font-weight: 600;
+}
+
+.referalCard{
+  padding: 5px;
+  border: 2px solid rgb(145, 125, 125);
+  border-radius: 12px;
+  font-size: medium;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: 0.5s ease;
+}
+
+.referalCard i{
+  font-size: 20px;
+}
+
+.green{
+  color: green;
+  font-weight: 500;
+}
+
+.red{
+  color: red;
+  font-weight: 500;
+
+}
+
+.graph {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(400px,1fr));
+  gap: 20px;
+}
+
+.grapher{
+  background-color: var(--content);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.grapher canvas{
+  background-color: var(--content);
+  height: 300px;
+  width: 300px;
+}
+
+.lineGraph{
+  background-color: var(--content);
+  display: flex;
+  flex-direction: column;   
+  gap: 10px;
+  border-radius: 12px;
+  border: 1px solid black;
+  padding: 4px;
+}
+
+.titleline{
+    font-size: medium;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.titleline p span{
+    color: green;
+}
+
+
+.chargraph {
+  background-color: var(--content);
+  display: flex;
+  flex-direction: column;
+  font-size: medium;
+  justify-content: center;
+  border-radius: 12px;
+  border: 1px solid black;
+  padding: 4px;
+}
+
+
+.chartDesc {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.chartHeading { 
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-weight: 600;
+}
+
+.chartHeading span {
+  color: red;
+}
+
+.proofCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(100px,1fr));
+  gap: 10px;
+}
+
+.proofCard {
+  border: 1px solid rgb(104, 96, 96);
+  padding: 10px;
+  align-items: center;
+  gap: 10px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+}
+
+.projects {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.footerLeft,.orderOverview{
+  flex: 1 1 0;
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 12px;
+  gap: 10px;
+  border: 1px solid black;
+  padding: 10px;
+  background-color: var(--content);
+}
+table {
+    text-align: center;
+}
+
+table i{
+  font-size: 1.3em;
+}
+
+td{
+  padding: 5px;
+}
+
+td img{
+  height: 50px;
+  width: 50px;
+  object-fit: cover;
+  border-radius: 60%;
+}
+
+.footerH{
+   height: 400px;
+   width: 100%;
+}
+
+.profDesc{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.profDesc svg{
+  height: 30px;
+  border-radius: 60%;
+}
+
+.card,.proofCard{
+  transition: 1s ease;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.card:hover,.proofCard:hover,li:hover,.referalCard:hover,button,.dashNav i:hover{
+  cursor: pointer;
+  box-shadow: 0 1px 5px rgba(128, 128, 136, 0.6);
+  transform: translateY(-5px);
+} 
+
+
+
+.sipCard,.helpCard{
+  background-image: url("https://images.unsplash.com/photo-1673214074980-4b0d5c5f46bc?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-size: cover;      
+  background-position: center; 
+  background-repeat: no-repeat;
+}
+
+.handburger{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  display: none;
+}
+
+.handburger i{
+  margin-left: 10px;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+
+@media screen and (max-width:1024px) {
+
+  aside{
+    width: 200px;
+  }
+
+  .grapher canvas{
+    height: 200px;
+    width: 200px;
+  }
+
+
+  .cards,
+  .sipCards,
+  .overviewCards {
+    display: grid;
+    grid-template-columns: repeat(2,1fr); 
+    gap: 15px;
+  }
+
+  .projects{
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+}
+
+@media screen and (max-width:720px) {
+  
+   .navlist{
+    display: none;
+   }
+
+   .grapher canvas{
+    height: 200px;
+    width: 200px;
+  }
+
+
+  .cards,
+  .sipCards,
+  .overviewCards {
+    display: grid;
+    grid-template-columns: repeat(1,1fr); 
+    gap: 15px;
+  }
+
+  .projects{
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+   .handburger{
+    display: block;
+   }
+
+  aside{
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    right: 10px;
+    height: 100vh;
+    background-color: var(--bgcTop);
+    margin-top: 45px;
+    transition: active 1s ease;
+  }
+
+  aside.active{
+    display: block;
+  }
+
+}
